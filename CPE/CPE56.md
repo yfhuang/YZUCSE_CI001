@@ -1,8 +1,8 @@
-# CPE26 Problem List
+# CPE56 Problem List
 
-This document lists the official CPE26 problem set used as the selection pool starting in 2027. Each CPE exam may choose one problem from this list.
+This document lists the official CPE56 problem set used as the selection pool starting in 2027. Each CPE exam may choose one problem from this list.
 
-Source: [CPE26 official list](https://cpe.mcu.edu.tw/cpelist.php)
+Source: [CPE56 official list](https://cpe.mcu.edu.tw/cpelist.php)
 
 | No. | Category | Problem Title | CPE ID | UVa ID |
 |---:|---|---|---|---|

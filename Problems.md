@@ -58,3 +58,14 @@ The midterm takes place in Week 8.
 ## Final
 
 The final exam will take place in Week 16.
+
+| No. | UVa | Problem Title | Difficulty |
+|-----|-----|---------------|------------|
+| 1 | [UVa 10921](https://onlinejudge.org/external/109/10921.pdf) | Find the Telephone | Easy |
+| 2 | [UVa 11650](https://onlinejudge.org/external/116/11650.pdf) | Mirror Clock | Easy |
+| 3 | [UVa 13178](https://onlinejudge.org/external/131/13178.pdf) | Is it multiple of 3? | Regular |
+| 4 | [UVa 10018](https://onlinejudge.org/external/100/10018.pdf) | Reverse and Add | Regular |
+| 5 | [UVa 10107](https://onlinejudge.org/external/101/10107.pdf) | What is the Median? | Advanced |
+| 6 | [UVa 10340](https://onlinejudge.org/external/103/10340.pdf) | All in All | Advanced |
+| 7 | [UVa 102](https://onlinejudge.org/external/1/102.pdf) | Ecological Bin Packing | Elite |
+| 8 | [UVa 10102](https://onlinejudge.org/external/101/10102.pdf) | The path in the colored field | Elite |
